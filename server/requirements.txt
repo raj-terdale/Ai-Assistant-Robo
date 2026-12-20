@@ -1,0 +1,4 @@
+Flask
+groq
+gTTS
+imageio-ffmpeg
